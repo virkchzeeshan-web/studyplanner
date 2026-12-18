@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Studyplanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sm_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/sm_surface</item>
+        <item name="android:windowBackground">@color/sm_background</item>
+        <item name="colorError">@color/sm_error</item>
+    </style>
+
+    <style name="Theme.Studyplanner" parent="Base.Theme.Studyplanner" />
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- StudyMate Palette (Dark) -->
+    <color name="sm_primary">#FF453A</color>
+    <color name="sm_primary_dark">#FF3B30</color>
+    <color name="sm_primary_light">#3A1C1C</color>
+    <color name="sm_background">#121212</color>
+    <color name="sm_surface">#1E1E1E</color>
+    <color name="sm_card">#252525</color>
+    <color name="sm_text_primary">#F5F5F5</color>
+    <color name="sm_text_secondary">#AAAAAA</color>
+    <color name="sm_border">#333333</color>
+    <color name="sm_error">#FF453A</color>
+    <color name="sm_success">#30D158</color>
+    <color name="sm_warning">#FF9F0A</color>
+
+    <!-- Priority Badges -->
+    <color name="sm_badge_low_bg">#1A2E40</color>
+    <color name="sm_badge_low_text">#64B5F6</color>
+    <color name="sm_badge_medium_bg">#3E2723</color>
+    <color name="sm_badge_medium_text">#FFB74D</color>
+    <color name="sm_badge_high_bg">#3A1C1C</color>
+    <color name="sm_badge_high_text">#EF5350</color>
+</resources>
